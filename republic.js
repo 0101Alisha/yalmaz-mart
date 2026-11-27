@@ -97,8 +97,8 @@
 
         formation.forEach(jet => drawJet(planeX + jet.dx, jet.dy));
 
-        planeX += 50;
-        if (planeX > canvas.width + 100) {
+        planeX += 10;
+        if (planeX > canvas.width + 10) {
             planeX = -250;
         }
 
